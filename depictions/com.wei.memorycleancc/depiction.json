@@ -1,0 +1,31 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        { "class": "DepictionHeaderView", "title": "Memory Clean CC" },
+        { "class": "DepictionMarkdownView", "markdown": "控制中心独立内存清理磁贴：点按即触发系统内存压力回收，不杀进程、无悬浮球，并显示释放结果。", "useSpacing": true },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionHeaderView", "title": "功能" },
+        { "class": "DepictionMarkdownView", "markdown": "- 控制中心 **sparkles** 磁贴，点按直接开始清理\n- 清理中磁贴变橙，完成后恢复并显示「已清理 N MB（用时 X 秒）」\n- 长按展开查看「一键清理」标题、状态与上次结果\n- 复用 Reveil 式内存压力回收，不终止任何进程\n- 支持中文界面与 VoiceOver 辅助功能", "useSpacing": true },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionHeaderView", "title": "信息" },
+        { "class": "DepictionTableTextView", "title": "版本", "text": "1.0.0" },
+        { "class": "DepictionTableTextView", "title": "作者", "text": "Wei" },
+        { "class": "DepictionTableTextView", "title": "系统要求", "text": "iOS 16.0 或更高版本" },
+        { "class": "DepictionTableTextView", "title": "依赖", "text": "CCSupport、ElleKit 越狱环境" }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        { "class": "DepictionSubheaderView", "title": "1.0.0" },
+        { "class": "DepictionMarkdownView", "markdown": "- 首次发布：控制中心一键清理磁贴。\n- 多线程无节流内存压力回收，6 线程 / 16MB 批触摸。\n- 清理中橙色反馈，完成后恢复并显示结果。\n- 支持展开视图状态与辅助功能。", "useSpacing": true }
+      ]
+    }
+  ]
+}

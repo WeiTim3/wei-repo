@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Clean CC</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+    background: #f2f2f7;
+    color: #1c1c1e;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 16px; }
+  .banner { width: 100%; height: auto; display: block; border-radius: 14px; }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-top: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .head { display: flex; align-items: center; gap: 14px; }
+  .icon { width: 64px; height: 64px; border-radius: 15px; flex: 0 0 auto; }
+  h1 { font-size: 22px; margin: 0; }
+  .author { color: #8e8e93; font-size: 14px; margin: 2px 0 0; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  p { margin: 0 0 10px; }
+  ul { margin: 0; padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  .meta { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 14px; }
+  .meta dt { color: #8e8e93; }
+  .meta dd { margin: 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f2f2f7; }
+    .card { background: #1c1c1e; box-shadow: none; }
+    .author, .meta dt { color: #8e8e93; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="banner" src="banner.png" alt="Memory Clean CC">
+  <div class="card">
+    <div class="head">
+      <img class="icon" src="icon.png" alt="Memory Clean CC 图标">
+      <div>
+        <h1>Memory Clean CC</h1>
+        <p class="author">作者：Wei</p>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>简介</h2>
+    <p>控制中心一键内存压力回收磁贴：不杀进程、无悬浮球，点按即开始清理并显示释放结果。</p>
+    <p>清理时磁贴变为橙色，完成后恢复并提示「已清理 N MB（用时 X 秒）」；长按可展开查看「一键清理」标题、状态与上次结果。</p>
+  </div>
+  <div class="card">
+    <h2>信息</h2>
+    <dl class="meta">
+      <dt>版本</dt><dd>1.0.0</dd>
+      <dt>作者</dt><dd>Wei</dd>
+      <dt>系统要求</dt><dd>iOS 16.0+</dd>
+      <dt>依赖</dt><dd>CCSupport、ElleKit 越狱环境</dd>
+    </dl>
+  </div>
+  <div class="card">
+    <h2>更新日志</h2>
+    <p><strong>1.0.0</strong></p>
+    <ul>
+      <li>首次发布：控制中心一键清理磁贴。</li>
+      <li>多线程无节流内存压力回收，6 线程 / 16MB 批触摸。</li>
+      <li>清理中橙色反馈，完成后恢复并显示结果。</li>
+      <li>支持展开视图状态与辅助功能。</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
