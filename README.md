@@ -1,14 +1,14 @@
 # WeiTim3/wei-repo
 
-An APT source for jailbroken iOS, published with Apelin.
+An APT source for jailbroken iOS.
 
 Add `https://weitim3.github.io/wei-repo/` in Irisin.
 
 ## How it works
 
 - Packages are the `.deb` files in `debs/`, named
-  `<Package>_<Version>_<Architecture>.deb`. Apelin's Distribute… page
-  publishes a release build here; a `.deb` pushed by hand works the same.
+  `<Package>_<Version>_<Architecture>.deb`. Release builds are published here;
+  a `.deb` pushed by hand works the same.
 - On every push to `main`, `.github/workflows/update-repository.yml` runs
   `scripts/update-repository.sh`, which indexes `debs/` into `Packages`,
   `Packages.xz` and `Release`, and publishes the site to GitHub Pages.
